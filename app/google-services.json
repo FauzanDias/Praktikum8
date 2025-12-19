@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "973264792882",
+    "project_id": "praktikum8-4aef1",
+    "storage_bucket": "praktikum8-4aef1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:973264792882:android:aba6cf58872a8e52d9bb2b",
+        "android_client_info": {
+          "package_name": "com.khairi.prak8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHDZ3Dp96xi9UPVHg5vfSwRXxhrntiX3c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:973264792882:android:1d07bc8dbc730809d9bb2b",
+        "android_client_info": {
+          "package_name": "com.khairi.praktikum8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHDZ3Dp96xi9UPVHg5vfSwRXxhrntiX3c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
